@@ -7,7 +7,7 @@ Documentation of version 2 endpoints can be found [here](https://api.cwac2019.ir
 ## Site Goals
 To provide an interface for users to verify applicant eligibility, manage eligibility critera, track inventories and referrals as they relate to eligibility verification
 
-Project Success Critera:
+Project Success Criteria:
 - Functioning Authentication and access control.
 - User (all) management by program admin
 - Agency (all) management by program admin
