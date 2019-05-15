@@ -1,6 +1,7 @@
 # General Information
 ## Back-end API
 Documentation of version 1 endpoints can be found [here](https://api.cwac2019.irl.technology/swagger)
+
 Documentation of version 2 endpoints can be found [here](https://api.cwac2019.irl.technology/v2/swagger)
 
 ## Site Goals
