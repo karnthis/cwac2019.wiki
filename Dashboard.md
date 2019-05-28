@@ -1,12 +1,12 @@
 # Dashboard Page Information
 ## Expected API Endpoints
 
-1. `/elig/allOrg`: `GET`
-2. `/inv/allOrgs`: `GET`
-3. `/cal/allSummary`: `GET`
-4. `/inv/myOrgDispense`: `PUT`
-5. `/refer/addOne`: `POST`
-6. `/cal/oneFull/{class_id}`: `GET`
+1. `/elig/allOrg` : `GET`
+2. `/inv/allOrgs` : `GET`
+3. `/cal/allSummary` : `GET`
+4. `/inv/myOrgDispense` : `PUT`
+5. `/refer/addOne` : `POST`
+6. `/cal/oneFull/{class_id}` : `GET`
 
 Documentation of endpoints can be found [here](https://api.cwac2019.irl.technology/v2/swagger/#/)
 

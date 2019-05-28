@@ -1,9 +1,9 @@
 # Inventory Page Information
 ## Expected API Endpoints
 
-1. `/inv/myOrg`: `GET`
-2. `/inv/myOrg`: `PUT`
-3. `/inv/myOrgDispense`: `PUT`
+1. `/inv/myOrg` : `GET`
+2. `/inv/myOrg` : `PUT`
+3. `/inv/myOrgDispense` : `PUT`
 
 Documentation of endpoints can be found [here](https://api.cwac2019.irl.technology/v2/swagger/#/Inventory)
 
