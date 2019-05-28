@@ -9,5 +9,5 @@ FOS Specifications
 	- [Referral Management](https://github.com/karnthis/cwac2019/wiki/Referral)
 	- [Inventory Management](https://github.com/karnthis/cwac2019/wiki/Inventory)
 	- [Class Management](https://github.com/karnthis/cwac2019/wiki/Event)
-	- [Oganization Management](https://github.com/karnthis/cwac2019/wiki/Oganization)
+	- [Organization Management](https://github.com/karnthis/cwac2019/wiki/Organization)
 	- [User Management](https://github.com/karnthis/cwac2019/wiki/User)
